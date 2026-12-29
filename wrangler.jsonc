@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "harshharit",
+  "name": "portfolio",
   "compatibility_date": "2026-12-01",
   /* The site is plain files: the build writes them into out/. */
   "assets": { "directory": "./out", "not_found_handling": "404-page" }

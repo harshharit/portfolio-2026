@@ -15,7 +15,7 @@ const manrope = Manrope({
 });
 
 /* The live address. Shared links need it to find the preview image: change it here for an own domain. */
-const SITE_URL = "https://harshharit.harshharit20.workers.dev";
+const SITE_URL = "https://portfolio.harshharit20.workers.dev";
 const TITLE = "Harsh Harit | Full Stack Developer";
 const DESCRIPTION =
   "Portfolio of Harsh Harit, a full stack developer from Noida, India, building modern web apps with a focus on performance and design.";
