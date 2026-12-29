@@ -42,3 +42,6 @@ next-env.d.ts
 
 # full-size photos: they hold GPS coordinates
 /originals/
+
+# cloudflare
+.wrangler/

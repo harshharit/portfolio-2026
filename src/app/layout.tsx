@@ -14,6 +14,8 @@ const manrope = Manrope({
   subsets: ["latin"],
 });
 
+/* The live address. Shared links need it to find the preview image: change it here for an own domain. */
+const SITE_URL = "https://harshharit.harshharit20.workers.dev";
 const TITLE = "Harsh Harit | Full Stack Developer";
 const DESCRIPTION =
   "Portfolio of Harsh Harit, a full stack developer from Noida, India, building modern web apps with a focus on performance and design.";
@@ -21,10 +23,7 @@ const DESCRIPTION =
 /* The icons and the preview image for shared links are the files next to this one: favicon.ico,
    icon.svg, apple-icon.png and opengraph-image.jpg. */
 export const metadata: Metadata = {
-  /* Shared links need the full address of the image. Vercel fills in the site's own. */
-  metadataBase: new URL(
-    process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000",
-  ),
+  metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
   openGraph: { type: "website", url: "/", siteName: "Harsh Harit", title: TITLE, description: DESCRIPTION, locale: "en_US" },
