@@ -29,7 +29,7 @@ export const PROJECTS: Project[] = [
     role: "Web Application",
     stack: "Node.js, Express.js, React.js, AI, ML",
     date: "May 2024",
-    image: "/projects/leprosy1.webp",
+    image: "/projects/leprosy-card.webp",
     points: [
       "Developed a web application to diagnose and spread awareness about leprosy, using an AI/ML model based on Convolutional Neural Networks (CNN).",
       "Built WEvolve, a microblogging site for disease awareness, with a RAG (Retrieval-Augmented Generation)-powered chatbot to accurately answer user queries related to the platform and health topics.",

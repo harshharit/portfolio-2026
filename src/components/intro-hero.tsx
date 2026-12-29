@@ -63,9 +63,11 @@ export function IntroHero() {
           </Piece>
           <Piece x={left} delay={0.18} className="justify-self-end md:justify-self-start">
             I&rsquo;m
-            {/* TODO: Harsh's portrait goes here, as an image that fills the tile. */}
+            {/* The logo, as in src/app/icon.svg. A portrait can take its place, as an image that fills the tile. */}
             <span className="ml-[0.13em] inline-block h-[0.7em] w-[0.56em] overflow-hidden bg-[#b4cc6e] align-baseline">
-              <span className="grid size-full place-items-center text-[0.25em] leading-none tracking-[-0.02em] text-[#07080a]">HH</span>
+              <svg viewBox="0 0 64 64" className="size-full text-[#07080a]">
+                <path fill="currentColor" d="M8 16h12v12h8V16h12v32H28V36h-8v12H8z M46 16h11l-4 12h-8z" />
+              </svg>
             </span>
           </Piece>
           <Piece x={right} delay={0.3} className="md:col-start-2 md:row-start-2">

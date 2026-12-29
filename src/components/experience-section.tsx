@@ -14,5 +14,5 @@ const ITEMS: TimelineItem[] = EXPERIENCE.map(({ id, company, role, date, locatio
 }));
 
 export function ExperienceSection() {
-  return <Timeline id="experience" title="Experience" periodLabel="2020 – Present" items={ITEMS} />;
+  return <Timeline id="experience" title="Experience" periodLabel="2020 – 2025" items={ITEMS} />;
 }

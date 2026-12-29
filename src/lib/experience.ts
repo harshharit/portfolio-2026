@@ -37,11 +37,11 @@ export const EXPERIENCE: Experience[] = [
     id: "pharynx-ai",
     company: "Pharynx AI",
     role: "Full Stack Developer",
-    date: "May 2023 – Present",
+    date: "May 2023 – Dec 2025",
     location: "Noida",
     summary: "Integrated AI models in projects like Talking Avatar, AI Image Generator, and AI LLM Chat Model.",
     detail:
       "Developed the full frontend and backend for an AI-driven platform using Next.js and Nest.js, ensuring high performance and scalability. Collaborated with cross-functional teams to deliver AI-powered features and optimize backend systems.",
-    status: "Ongoing",
+    status: "Completed",
   },
 ];
